@@ -1,0 +1,1 @@
+apple_glass,Apple Glass,res_pack,YOUR_GITHUB,apple-glass,COMMIT_HASH,icon.png,cover.png,"苹果;Apple Watch;液态玻璃;图标包;官方图标",xiaomi,xmb11;xmb11nfc,
