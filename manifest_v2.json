@@ -1,45 +1,52 @@
 {
   "item": {
-    "id": "apple_glass",
+    "id": "zy-apple",
     "restype": "res_pack",
-    "name": "Apple Glass",
-    "description": "Apple Watch 官方 App 图标 1:1 复刻的液态玻璃图标包。\n23 个图标直接采用 Apple 官方原图（健身记录、闹钟、正念、日历、秒表、指南针、查找、心率、音乐、钱包、有声书、语音备忘录、相机遥控器、设置、睡眠、血氧、体能训练、生命体征、计时器、提醒事项、天气、经期追踪、世界时钟），支付宝 / 微信支付使用官方品牌标志，其余按 Apple Watch 风格补齐，36 个图标统一 100px 直径。\n免费、公益、开源，作者 ZY造物。",
+    "name": "Apple风格资源包",
+    "description": "# Apple Style\n**Apple Watch 风格图标包 · 适配小米手环 11 / 11 NFC**\n- Apple Watch 风格图标包，共 36 枚图标，统一 100px 直径\n- 23 枚基于 Apple 官方原图 1:1 复刻，其余按 Apple Watch 风格补齐\n- 适配设备：小米手环 11 / 11 NFC\n- 作者：ZY造物 · 版本 v1.06 · 免费 · 公益 · 开源",
     "preview": [
-      "preview/promo_01_hero.png",
-      "preview/promo_02_grid.png",
-      "preview/promo_03_official.png",
-      "preview/promo_04_glass.png",
-      "preview/promo_06_poster.png",
-      "preview/promo_05_light.png",
-      "preview/preview_sheet_wall.png",
-      "preview/preview_sheet.png",
-      "preview/preview_sheet_white.png"
+      "media/promo_01_hero.webp",
+      "media/promo_02_grid.webp",
+      "media/promo_03_official.webp",
+      "media/promo_04_glass.webp",
+      "media/promo_06_poster.webp"
     ],
-    "icon": "icon.png",
-    "cover": "cover.png",
+    "icon": "media/icon.webp",
+    "cover": "media/promo_05_light.webp",
     "author": [
       {
-        "name": "ZY造物",
-        "bindABAccount": false
+        "name": "zy3998",
+        "bindABAccount": true
       }
     ]
   },
   "links": [
     {
-      "icon": "github-logo",
-      "title": "开源仓库",
-      "url": "https://github.com/YOUR_GITHUB/apple-glass"
+      "title": "apple-style",
+      "url": "https://github.com/txvlog91/apple-style",
+      "icon": "github-logo"
     }
   ],
   "downloads": {
-    "xmb11": {
-      "version": "1.06",
-      "file_name": "apple-glass-xmb11.crpack"
-    },
     "xmb11nfc": {
       "version": "1.06",
-      "file_name": "apple-glass-xmb11.crpack"
+      "file_name": "downloads/zy-apple-xmb11.crpack",
+      "versionCode": 106
+    },
+    "xmb11": {
+      "version": "1.06",
+      "file_name": "downloads/zy-apple-xmb11.crpack",
+      "versionCode": 106
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "corona"
+        }
+      ]
+    }
+  }
 }
