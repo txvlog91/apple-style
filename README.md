@@ -1,8 +1,8 @@
-# Apple Glass
+# Apple Style
 
 **Apple Watch 风格图标包 · 适配小米手环 11 / 11 NFC**
 
-![Apple Glass](cover.png)
+![Apple Style](cover.png)
 
 ## 简介
 
@@ -14,7 +14,7 @@
 
 ## 展示图
 
-![Apple Glass 预览](promo_01_hero.png)
+![Apple Style 预览](promo_01_hero.png)
 
 ![全部 36 枚图标](promo_02_grid.png)
 
